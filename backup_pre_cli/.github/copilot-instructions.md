@@ -1,0 +1,1 @@
+- This file is generated as part of workspace scaffolding for the user.
